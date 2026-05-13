@@ -202,7 +202,7 @@ export default function CasinoPage() {
             </div>
           </div>
 
-          <div className="grid grid-cols-3 gap-4 mt-6 pt-6 border-t border-border-secondary/20">
+          <div className="grid grid-cols-3 gap-2 sm:gap-4 mt-6 pt-6 border-t border-border-secondary/20">
             <div>
               <div className="text-xs text-text-muted">Win chance</div>
               <div className="text-lg font-semibold tabular-nums mt-1">
